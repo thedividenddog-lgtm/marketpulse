@@ -1,0 +1,5 @@
+marketpulse/
+  index.html        ← the dashboard
+  vercel.json       ← routing config
+  api/
+    analyze.js      ← your secure backend
